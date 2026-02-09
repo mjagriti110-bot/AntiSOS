@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiSOS - Embrace Your Inner World</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌙 AntiSOS</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#quests">Quests</a></li>
+                <li><a href="#garden">Garden</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Your Safe Space Awaits</h1>
+            <p class="hero-subtitle">It's okay to be different. Embrace your introverted nature and find your community.</p>
+            <button class="cta-button" onclick="scrollToSection('community')">Join Us Today</button>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-element">🏠</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Why AntiSOS?</h2>
+                <p>Being introverted isn't a flaw—it's a strength. In a world that glorifies constant social interaction, we believe in creating a judgment-free zone where quiet souls can thrive.</p>
+                <ul class="benefits-list">
+                    <li>✓ Connect with like-minded individuals</li>
+                    <li>✓ Find resources for social anxiety</li>
+                    <li>✓ Learn self-care techniques</li>
+                    <li>✓ Share your story anonymously</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <h3>50%</h3>
+                    <p>of people are introverts</p>
+                </div>
+                <div class="stat-card">
+                    <h3>∞</h3>
+                    <p>Possibilities for quiet fun</p>
+                </div>
+                <div class="stat-card">
+                    <h3>1</h3>
+                    <p>True You</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2 class="section-title">What We Offer</h2>
+        <div class="features-grid">
+            <div class="feature-card clickable-card" onclick="scrollToSection('knowledge')" title="Click to explore facts!">
+                <div class="feature-icon">📚</div>
+                <h3>Knowledge Hub</h3>
+                <p>Explore articles about introversion, social anxiety, and personal growth.</p>
+            </div>
+            <div class="feature-card clickable-card" onclick="openGameZone()" title="Click to explore games!">
+                <div class="feature-icon">🎮</div>
+                <h3>Solo Activities</h3>
+                <p>Discover hobbies and activities perfect for enjoying alone time.</p>
+            </div>
+            <div class="feature-card clickable-card" onclick="openChatbot()" title="Click to chat with your AI friend!">
+                <div class="feature-icon">💬</div>
+                <h3>Anonymous Chat</h3>
+                <p>Share thoughts in private forums without revealing your identity.</p>
+            </div>
+            <div class="feature-card clickable-card" onclick="openWellnessPage()" title="Click to access wellness tools!">
+                <div class="feature-icon">🧘</div>
+                <h3>Wellness Tools</h3>
+                <p>Access meditation guides, mood tracker, and anxiety relief techniques.</p>
+            </div>
+            <div class="feature-card clickable-card" onclick="scrollToSection('connect')" title="Click to connect with peers">
+                <div class="feature-icon">🤝</div>
+                <h3>Peer Connect</h3>
+                <p>Share short tips, stories, and encouragement anonymously.</p>
+            </div>
+            <div class="feature-card clickable-card" onclick="openArtStudio()" title="Click to explore the art studio!">
+                <div class="feature-icon">🎨</div>
+                <h3>Creative Space</h3>
+                <p>Express yourself through forums, blogs, and digital art.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mood Tracker -->
+    <section class="mood-tracker">
+        <h2 class="section-title">How are you feeling today?</h2>
+        <div class="mood-container">
+            <button class="mood-btn" data-mood="energetic" onclick="trackMood('energetic')">⚡ Energetic</button>
+            <button class="mood-btn" data-mood="good" onclick="trackMood('good')">😊 Good</button>
+            <button class="mood-btn" data-mood="okay" onclick="trackMood('okay')">😐 Okay</button>
+            <button class="mood-btn" data-mood="tired" onclick="trackMood('tired')">😴 Tired</button>
+            <button class="mood-btn" data-mood="anxious" onclick="trackMood('anxious')">😰 Anxious</button>
+            <button class="mood-btn" data-mood="happy" onclick="trackMood('happy')">🥰 Happy</button>
+        </div>
+        <p class="mood-message" id="moodMessage"></p>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips-section">
+        <h2 class="section-title">Quick Tips for Your Day</h2>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <h3>Tip 1: Manage Your Energy</h3>
+                <p>Schedule social interactions around your energy levels. It's okay to decline events when you need alone time.</p>
+            </div>
+            <div class="tip-card">
+                <h3>Tip 2: Find Your Sanctuary</h3>
+                <p>Create a cozy space at home where you feel comfortable and safe. This is your recharge zone.</p>
+            </div>
+            <div class="tip-card">
+                <h3>Tip 3: Quality Over Quantity</h3>
+                <p>Invest in deeper friendships with 1-2 people rather than many shallow connections.</p>
+            </div>
+            <div class="tip-card">
+                <h3>Tip 4: Embrace Your Interests</h3>
+                <p>Pursue hobbies that genuinely excite you. Gaming, reading, coding, art—there's no guilt here!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Zone -->
+    <section id="games" class="game-zone hidden">
+        <h2 class="section-title">🎮 Game Zone - Have Some Fun!</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <h3>🎲 Dice Roller</h3>
+                <p>Roll the dice and test your luck!</p>
+                <button class="game-btn" onclick="playDiceGame()">Play</button>
+                <p id="diceResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🪨 Rock Paper Scissors</h3>
+                <p>Challenge the computer to a classic game</p>
+                <div class="rps-buttons">
+                    <button class="game-btn" onclick="playRPS('rock')">🪨 Rock</button>
+                    <button class="game-btn" onclick="playRPS('paper')">📄 Paper</button>
+                    <button class="game-btn" onclick="playRPS('scissors')">✂️ Scissors</button>
+                </div>
+                <p id="rpsResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🧠 Memory Game</h3>
+                <p>Match pairs and test your memory</p>
+                <div id="memoryGrid" class="memory-grid"></div>
+                <button class="game-btn" onclick="initMemoryGame()">Start Game</button>
+                <p id="memoryResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>⭕ Tic Tac Toe</h3>
+                <p>Play against the computer</p>
+                <div id="ticTacGrid" class="tictac-grid"></div>
+                <button class="game-btn" onclick="initTicTacToe()">New Game</button>
+                <p id="ticTacResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🎯 Number Guessing</h3>
+                <p>Guess the number between 1-100</p>
+                <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess">
+                <button class="game-btn" onclick="guessNumber()">Guess</button>
+                <p id="guessResult" class="game-result"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Testimonials -->
+    <section id="community" class="testimonials">
+        <h2 class="section-title">Real Stories</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"AntiSOS helped me understand that being introverted is not something to fix, but to celebrate."</p>
+                <h4>Alex, 24</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Finally found a community where I don't have to pretend to be someone I'm not!"</p>
+                <h4>Jordan, 31</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"The resources here have been a lifesaver for managing my social anxiety."</p>
+                <h4>Casey, 28</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"I love the anonymous forums. It's a safe space to express myself."</p>
+                <h4>Morgan, 22</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz -->
+    <section class="quiz-section">
+        <h2 class="section-title">Are You an Introvert?</h2>
+        <button class="cta-button" onclick="toggleQuiz()">Take The Quiz</button>
+        <div id="quizContainer" class="quiz-container" style="display: none;">
+            <div class="quiz-card">
+                <h3>Question 1: What's Your Ideal Weekend?</h3>
+                <button class="quiz-answer" onclick="updateScore(1)">A) Cozy night in with a book or game 📚</button>
+                <button class="quiz-answer" onclick="updateScore(0.5)">B) Mix of quiet time and socializing</button>
+                <button class="quiz-answer" onclick="updateScore(0)">C) Party and be around people! 🎉</button>
+            </div>
+            <div id="quizResult" class="quiz-result" style="display: none;">
+                <h3>Your Introversion Score: <span id="introScore">0</span>%</h3>
+                <p id="resultMessage"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solo Quest Section -->
+    <section id="quests" class="quest-section">
+        <h2 class="section-title">🎯 Solo Quests - Your Personal Journey</h2>
+        <p class="quest-subtitle">Complete daily and weekly challenges to grow and thrive at your own pace.</p>
+
+        <div class="quest-tabs">
+            <button class="quest-tab active" onclick="switchQuestTab('daily')">📅 Daily Quests</button>
+            <button class="quest-tab" onclick="switchQuestTab('weekly')">📆 Weekly Quests</button>
+            <button class="quest-tab" onclick="switchQuestTab('personal')">⭐ Personal Goals</button>
+        </div>
+
+        <div id="daily-quests" class="quest-container">
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>🧘 Mindfulness Moment</h3>
+                    <span class="quest-reward">+10 XP</span>
+                </div>
+                <p class="quest-description">Spend 5 minutes in silence, focusing on your breath.</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('mindfulness')">Start Quest</button>
+            </div>
+
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>📖 Creative Writing</h3>
+                    <span class="quest-reward">+15 XP</span>
+                </div>
+                <p class="quest-description">Write 100 words about your feelings today.</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('writing')">Start Quest</button>
+            </div>
+
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>🎨 Art Expression</h3>
+                    <span class="quest-reward">+12 XP</span>
+                </div>
+                <p class="quest-description">Create something on the digital canvas for 10 minutes.</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="scrollToSection('art')">Go to Art Studio</button>
+            </div>
+
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>🌱 Self-Care Ritual</h3>
+                    <span class="quest-reward">+10 XP</span>
+                </div>
+                <p class="quest-description">Do something that makes you feel good (bath, tea, walk, etc)</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('selfcare')">Mark Complete</button>
+            </div>
+
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>🎮 Fun & Games</h3>
+                    <span class="quest-reward">+8 XP</span>
+                </div>
+                <p class="quest-description">Play at least one game in the Game Zone.</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="scrollToSection('games')">Go to Games</button>
+            </div>
+
+            <div class="quest-card">
+                <div class="quest-header">
+                    <h3>🌙 Evening Reflection</h3>
+                    <span class="quest-reward">+9 XP</span>
+                </div>
+                <p class="quest-description">Reflect on 3 positive moments from today.</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('reflection')">Complete Quest</button>
+            </div>
+        </div>
+
+        <div id="weekly-quests" class="quest-container" style="display: none;">
+            <div class="quest-card extended">
+                <div class="quest-header">
+                    <h3>📚 Learning Time</h3>
+                    <span class="quest-reward">+50 XP</span>
+                </div>
+                <p class="quest-description">Learn something new (article, video, podcast about introversion or personal growth)</p>
+                <p class="quest-duration">Goal: 3 sessions this week</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('learning')">Log Session</button>
+            </div>
+
+            <div class="quest-card extended">
+                <div class="quest-header">
+                    <h3>💪 Wellness Sprint</h3>
+                    <span class="quest-reward">+60 XP</span>
+                </div>
+                <p class="quest-description">Complete at least 4 meditation or breathing exercises.</p>
+                <p class="quest-duration">Goal: Throughout the week</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="scrollToSection('wellness')">Go to Wellness</button>
+            </div>
+
+            <div class="quest-card extended">
+                <div class="quest-header">
+                    <h3>🎯 Personal Challenge</h3>
+                    <span class="quest-reward">+70 XP</span>
+                </div>
+                <p class="quest-description">Do one thing that slightly pushes your comfort zone (call a friend, attend an event, etc)</p>
+                <p class="quest-duration">Goal: 1 challenge this week</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('challenge')">Mark Complete</button>
+            </div>
+
+            <div class="quest-card extended">
+                <div class="quest-header">
+                    <h3>🎨 Creative Project</h3>
+                    <span class="quest-reward">+55 XP</span>
+                </div>
+                <p class="quest-description">Work on a creative project (art, writing, music, coding, etc)</p>
+                <p class="quest-duration">Goal: At least 2-3 sessions</p>
+                <div class="quest-progress">
+                    <div class="progress-bar-small">
+                        <div class="progress-fill-small" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button class="quest-btn" onclick="completeQuest('creative')">Log Progress</button>
+            </div>
+        </div>
+
+        <div id="personal-quests" class="quest-container" style="display: none;">
+            <div class="personal-quest-form">
+                <h3>Create Your Own Quest</h3>
+                <input type="text" id="questName" placeholder="Quest name (e.g., Read a book)">
+                <textarea id="questDescription" placeholder="Description and goals..."></textarea>
+                <input type="number" id="questXP" placeholder="XP Reward" min="10" max="100" value="25">
+                <button class="quest-btn full-width" onclick="createPersonalQuest()">Create Quest</button>
+            </div>
+
+            <div id="personal-quest-list" class="quest-list">
+                <p class="empty-state">No personal quests yet. Create one to get started!</p>
+            </div>
+        </div>
+
+        <!-- XP & Level Display -->
+        <div class="xp-display">
+            <div class="xp-card">
+                <div class="xp-stat">
+                    <span class="xp-label">Total XP</span>
+                    <span class="xp-value" id="totalXP">0</span>
+                </div>
+                <div class="xp-stat">
+                    <span class="xp-label">Level</span>
+                    <span class="xp-value" id="playerLevel">1</span>
+                </div>
+                <div class="xp-stat">
+                    <span class="xp-label">Daily Streak</span>
+                    <span class="xp-value" id="streak">0🔥</span>
+                </div>
+            </div>
+            <div class="level-progress">
+                <p class="progress-label">Progress to Next Level</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="levelProgress" style="width: 0%"></div>
+                </div>
+                <p id="levelText">0 / 100 XP</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+
+    
+
+    <!-- Digital Garden Section -->
+    <section id="garden" class="garden-section">
+        <h2 class="section-title">🌿 Digital Garden - Your Chill Zone</h2>
+        <p class="garden-subtitle">Grow your own peaceful garden. Click to care for your plants and watch them flourish.</p>
+
+        <div class="garden-stats">
+            <div class="stat">
+                <span class="stat-icon">💚</span>
+                <span class="stat-value" id="gardenHealth">100</span>
+                <span class="stat-label">Health</span>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">💧</span>
+                <span class="stat-value" id="gardenWater">100</span>
+                <span class="stat-label">Water</span>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">☀️</span>
+                <span class="stat-value" id="gardenSunlight">100</span>
+                <span class="stat-label">Sunlight</span>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">🌱</span>
+                <span class="stat-value" id="plantCount">0</span>
+                <span class="stat-label">Plants</span>
+            </div>
+        </div>
+
+        <div class="garden-container">
+            <div class="garden-grid" id="gardenGrid">
+                <!-- Plants will be dynamically added here -->
+            </div>
+
+            <div class="garden-sidebar">
+                <h3>Plant Selection</h3>
+                <div class="plant-selector">
+                    <button class="plant-btn" onclick="plantSeed('sunflower')" title="Bright and cheerful" data-plant="sunflower">
+                        <span>🌻</span>
+                        <span>Sunflower</span>
+                    </button>
+                    <button class="plant-btn" onclick="plantSeed('rose')" title="Beautiful and serene" data-plant="rose">
+                        <span>🌹</span>
+                        <span>Rose</span>
+                    </button>
+                    <button class="plant-btn" onclick="plantSeed('tulip')" title="Graceful and elegant" data-plant="tulip">
+                        <span>🌷</span>
+                        <span>Tulip</span>
+                    </button>
+                    <button class="plant-btn" onclick="plantSeed('cactus')" title="Low maintenance" data-plant="cactus">
+                        <span>🌵</span>
+                        <span>Cactus</span>
+                    </button>
+                    <button class="plant-btn" onclick="plantSeed('tree')" title="Strong and rooted" data-plant="tree">
+                        <span>🌳</span>
+                        <span>Tree</span>
+                    </button>
+                    <button class="plant-btn" onclick="plantSeed('clover')" title="Lucky and peaceful" data-plant="clover">
+                        <span>🍀</span>
+                        <span>Clover</span>
+                    </button>
+                </div>
+
+                <h3>Garden Tools</h3>
+                <div class="garden-controls">
+                    <button class="control-btn" onclick="waterGarden()">
+                        <span>💧</span> Water
+                    </button>
+                    <button class="control-btn" onclick="sunnifyGarden()">
+                        <span>☀️</span> Sunlight
+                    </button>
+                    <button class="control-btn" onclick="clearGarden()">
+                        <span>🗑️</span> Clear
+                    </button>
+                    <button class="control-btn" onclick="randomGarden()">
+                        <span>🎲</span> Random
+                    </button>
+                </div>
+
+                <h3>Tips</h3>
+                <div class="garden-tips">
+                    <p>💡 Click plants to make them happy!</p>
+                    <p>💡 Water your garden regularly</p>
+                    <p>💡 Plants need sunlight to grow</p>
+                    <p>💡 Each plant has its own personality</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="garden-messages" id="gardenMessages">
+            <p class="welcome-msg">Welcome to your garden! Plant a seed to begin your journey. 🌱</p>
+        </div>
+    </section>
+
+    <!-- Knowledge Hub Section -->
+    <section id="knowledge" class="knowledge-section">
+        <h2 class="section-title">🧠 Knowledge Hub</h2>
+        <p class="section-subtitle">Expand your mind with fascinating facts about mental health, introverts, and well-being.</p>
+        
+        <div class="knowledge-hub-container">
+            <div class="knowledge-hub-card">
+                <button class="knowledge-btn" onclick="showRandomFact()">
+                    <span class="fact-icon">✨</span>
+                    <span class="btn-text">Get a Random Fact</span>
+                </button>
+                <p class="knowledge-hint">Click the button to discover interesting facts!<br>Learn something new every time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fact Modal Pop-up -->
+    <div id="factModal" class="fact-modal">
+        <div class="fact-modal-content">
+            <button class="modal-close" onclick="closeFactModal()">&times;</button>
+            <div class="fact-modal-inner">
+                <h3 id="factTitle">💡 Did You Know?</h3>
+                <p id="factContent">Loading fascinating fact...</p>
+                <div class="fact-footer">
+                    <button class="fact-nav-btn" onclick="showPreviousFact()">← Previous</button>
+                    <span class="fact-counter" id="factCounter">1/50</span>
+                    <button class="fact-nav-btn" onclick="showNextFact()">Next →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Peer Connect Section -->
+    <section id="connect" class="connect-section">
+        <h2 class="section-title">🤝 Peer Connect</h2>
+        <p class="section-subtitle">Connect anonymously with others who understand your journey. Share tips, short stories, and encouragement.</p>
+
+        <div class="connect-container">
+            <div class="connect-left">
+                <form id="connectForm" class="connect-form" onsubmit="postConnectMessage(event)">
+                    <input id="connectNick" type="text" placeholder="Nickname (optional)" maxlength="20">
+                    <textarea id="connectInput" placeholder="Share a tip or short story..." required maxlength="300"></textarea>
+                    <div class="connect-actions">
+                        <button type="submit" class="cta-button">Post Anonymously</button>
+                        <button type="button" class="control-btn" onclick="clearConnectForm()">Clear</button>
+                    </div>
+                    <p id="connectMsg" class="connect-msg"></p>
+                </form>
+            </div>
+            <div class="connect-right">
+                <h3>Recent Posts</h3>
+                <div id="connectList" class="connect-list">
+                    <!-- Posts injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <form class="contact-form" action="https://formspree.io/f/mlgwdpgp" method="POST" onsubmit="handleSubmit(event)">
+            
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="cta-button">Send Message</button>
+        </form>
+        <p id="formMessage" class="form-message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AntiSOS - A Safe Haven for Introverts. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

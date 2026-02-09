@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Art Studio - AntiSOS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌙 AntiSOS</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#quests">Quests</a></li>
+                <li><a href="index.html#garden">Garden</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Digital Art Studio -->
+    <section id="art" class="art-section">
+        <h2 class="section-title">🎨 Digital Art Studio - Create & Relax</h2>
+        <p class="art-subtitle">Express yourself through art. Let your creativity flow freely.</p>
+        
+        <div class="art-container">
+            <!-- Canvas -->
+            <div class="canvas-wrapper">
+                <canvas id="artCanvas" class="art-canvas" width="800" height="500"></canvas>
+                <p class="canvas-hint">Click and drag to draw</p>
+            </div>
+
+            <!-- Tools Panel -->
+            <div class="art-tools">
+                <div class="tool-group">
+                    <label for="colorPicker">🎨 Color:</label>
+                    <input type="color" id="colorPicker" value="#FF69B4" class="color-input">
+                </div>
+
+                <div class="tool-group">
+                    <label for="brushSize">🖌️ Brush Size:</label>
+                    <input type="range" id="brushSize" min="1" max="50" value="5" class="brush-slider">
+                    <span id="sizeDisplay">5px</span>
+                </div>
+
+                <div class="tool-group">
+                    <label>✏️ Tool:</label>
+                    <div class="tool-buttons">
+                        <button class="tool-btn active" data-tool="pen" onclick="selectTool('pen')">Pen</button>
+                        <button class="tool-btn" data-tool="eraser" onclick="selectTool('eraser')">Eraser</button>
+                    </div>
+                </div>
+
+                <div class="tool-group">
+                    <label>✨ Patterns:</label>
+                    <div class="pattern-buttons">
+                        <button class="pattern-btn" onclick="drawPattern('grid')">Grid</button>
+                        <button class="pattern-btn" onclick="drawPattern('circles')">Circles</button>
+                        <button class="pattern-btn" onclick="drawPattern('mandala')">Mandala</button>
+                    </div>
+                </div>
+
+                <div class="tool-group actions">
+                    <button class="action-btn clear-btn" onclick="clearCanvas()">🗑️ Clear</button>
+                    <button class="action-btn save-btn" onclick="saveArt()">💾 Save</button>
+                    <button class="action-btn undo-btn" onclick="undoDrawing()">↶ Undo</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Preview -->
+        <div class="art-gallery">
+            <h3>Your Creations</h3>
+            <div class="gallery-grid" id="galleryGrid">
+                <p class="gallery-hint">Your saved artworks will appear here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AntiSOS - A Safe Haven for Introverts. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

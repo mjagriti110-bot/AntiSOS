@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Chat - AntiSOS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌙 AntiSOS</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#quests">Quests</a></li>
+                <li><a href="index.html#garden">Garden</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Anonymous Chat Page -->
+    <section id="chatbot" class="chatbot-page">
+        <h2 class="section-title">💬 Talk to Your Friend</h2>
+        <p class="chatbot-subtitle">Share your feelings with our compassionate AI friend. We're here to listen.</p>
+        <div class="chatbot-container">
+            <div class="chat-box" id="chatBox">
+                <div class="chat-message bot-message">
+                    <p>👋 Hi there! I'm here as your friend. How are you feeling today? Feel free to share anything on your mind.</p>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input 
+                    type="text" 
+                    id="chatInput" 
+                    class="chat-input" 
+                    placeholder="Share your feelings or thoughts..." 
+                    onkeypress="handleChatKeypress(event)"
+                >
+                <button class="chat-send-btn" onclick="sendChatMessage()">Send</button>
+            </div>
+            <button class="chat-clear-btn" onclick="clearChat()">Clear Chat</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AntiSOS - A Safe Haven for Introverts. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

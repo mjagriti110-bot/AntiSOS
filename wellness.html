@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditation & Anxiety Relief - AntiSOS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌙 AntiSOS</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#quests">Quests</a></li>
+                <li><a href="index.html#garden">Garden</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Wellness Page -->
+    <section id="wellness" class="wellness-section">
+        <h2 class="section-title">🧘 Meditation & Anxiety Relief</h2>
+        <p class="wellness-subtitle">Take a moment to calm your mind and soothe your anxiety.</p>
+
+        <div class="wellness-container">
+            <!-- Breathing Exercise -->
+            <div class="wellness-card">
+                <h3>🫁 Guided Breathing Exercise</h3>
+                <p>Follow the animation to breathe deeply and relax.</p>
+                
+                <div class="breathing-container">
+                    <div class="breathing-circle" id="breathingCircle"></div>
+                    <div class="breathing-text" id="breathingText">Breathe</div>
+                </div>
+                
+                <div class="breathing-controls">
+                    <button class="wellness-btn" onclick="startBreathingExercise()">Start (4 min)</button>
+                    <button class="wellness-btn secondary" onclick="stopBreathingExercise()">Stop</button>
+                </div>
+                <p class="breathing-info" id="breathingInfo"></p>
+            </div>
+
+            <!-- Quick Anxiety Relief -->
+            <div class="wellness-card">
+                <h3>⚡ Quick Anxiety Relief (5-1-5 Grounding)</h3>
+                <p>Use the 5 senses to ground yourself in the present moment.</p>
+                
+                <div class="grounding-steps">
+                    <div class="step-btn" onclick="startGrounding()">
+                        <span class="step-number">5</span>
+                        <span class="step-text">Things You See</span>
+                    </div>
+                    <div class="step-btn" onclick="scrollGroundingSteps()">
+                        <span class="step-number">4</span>
+                        <span class="step-text">Things You Hear</span>
+                    </div>
+                    <div class="step-btn">
+                        <span class="step-number">3</span>
+                        <span class="step-text">Things You Touch</span>
+                    </div>
+                    <div class="step-btn">
+                        <span class="step-number">2</span>
+                        <span class="step-text">Things You Smell</span>
+                    </div>
+                    <div class="step-btn">
+                        <span class="step-number">1</span>
+                        <span class="step-text">Thing You Taste</span>
+                    </div>
+                </div>
+                <button class="wellness-btn full-width" onclick="startGrounding()">Start Grounding</button>
+            </div>
+
+            <!-- Meditation Tracks -->
+            <div class="wellness-card">
+                <h3>🎵 Meditation Guides</h3>
+                <p>Choose a guided meditation to calm your mind.</p>
+                
+                <div class="meditation-list">
+                    <button class="meditation-btn" onclick="startMeditation('body-scan')">
+                        <span>🧘‍♀️ Body Scan</span>
+                        <span class="duration">10 min</span>
+                    </button>
+                    <button class="meditation-btn" onclick="startMeditation('loving-kindness')">
+                        <span>💜 Loving-Kindness</span>
+                        <span class="duration">8 min</span>
+                    </button>
+                    <button class="meditation-btn" onclick="startMeditation('sleep')">
+                        <span>😴 Sleep & Relaxation</span>
+                        <span class="duration">15 min</span>
+                    </button>
+                    <button class="meditation-btn" onclick="startMeditation('anxiety')">
+                        <span>😰 Anxiety Release</span>
+                        <span class="duration">7 min</span>
+                    </button>
+                    <button class="meditation-btn" onclick="startMeditation('focus')">
+                        <span>🎯 Focus & Clarity</span>
+                        <span class="duration">12 min</span>
+                    </button>
+                </div>
+                <p id="meditationStatus" class="meditation-status"></p>
+            </div>
+
+            <!-- Ambient Sounds -->
+            <div class="wellness-card">
+                <h3>🌿 Ambient Sounds</h3>
+                <p>Choose soothing background sounds.</p>
+                
+                <div class="sounds-grid">
+                    <button class="sound-btn" onclick="toggleSound('rain')" data-sound="rain">
+                        <span>🌧️</span>
+                        <span>Rain</span>
+                    </button>
+                    <button class="sound-btn" onclick="toggleSound('ocean')" data-sound="ocean">
+                        <span>🌊</span>
+                        <span>Ocean Waves</span>
+                    </button>
+                    <button class="sound-btn" onclick="toggleSound('forest')" data-sound="forest">
+                        <span>🌲</span>
+                        <span>Forest</span>
+                    </button>
+                    <button class="sound-btn" onclick="toggleSound('fireplace')" data-sound="fireplace">
+                        <span>🔥</span>
+                        <span>Fireplace</span>
+                    </button>
+                    <button class="sound-btn" onclick="toggleSound('birds')" data-sound="birds">
+                        <span>🐦</span>
+                        <span>Birds</span>
+                    </button>
+                    <button class="sound-btn" onclick="toggleSound('wind')" data-sound="wind">
+                        <span>💨</span>
+                        <span>Wind Chimes</span>
+                    </button>
+                </div>
+                <p class="sound-info" id="soundInfo"></p>
+            </div>
+
+            <!-- Anxiety Tips -->
+            <div class="wellness-card">
+                <h3>💡 Quick Anxiety Tips</h3>
+                <p>Helpful techniques you can use anytime.</p>
+                
+                <div class="tips-list">
+                    <div class="tip-item">
+                        <h4>🫁 Progressive Muscle Relaxation</h4>
+                        <p>Tense each muscle group for 5 sec, then release. Repeat 3 times per area.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h4>❄️ Cold Water Technique</h4>
+                        <p>Splash cold water on your face or hold ice. This activates your parasympathetic nervous system.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h4>✍️ Brain Dump</h4>
+                        <p>Write down all your anxious thoughts. Once on paper, they lose their power.</p>
+                    </div>
+                    <div class="tip-item">
+                        <h4>🚶 Movement Matters</h4>
+                        <p>Take a 5-minute walk or gentle stretch. Movement dissolves anxiety.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wellness Progress -->
+        <div class="wellness-progress">
+            <h3>Today's Wellness Score</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+            <p id="progressText">Complete exercises to track your wellness journey!</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 AntiSOS - A Safe Haven for Introverts. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

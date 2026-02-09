@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Zone - AntiSOS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌙 AntiSOS</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#quests">Quests</a></li>
+                <li><a href="index.html#garden">Garden</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Game Zone -->
+    <section id="games" class="game-zone">
+        <h2 class="section-title">🎮 Game Zone - Have Some Fun!</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <h3>🎲 Dice Roller</h3>
+                <p>Roll the dice and test your luck!</p>
+                <button class="game-btn" onclick="playDiceGame()">Play</button>
+                <p id="diceResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🪨 Rock Paper Scissors</h3>
+                <p>Challenge the computer to a classic game</p>
+                <div class="rps-buttons">
+                    <button class="game-btn" onclick="playRPS('rock')">🪨 Rock</button>
+                    <button class="game-btn" onclick="playRPS('paper')">📄 Paper</button>
+                    <button class="game-btn" onclick="playRPS('scissors')">✂️ Scissors</button>
+                </div>
+                <p id="rpsResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🧠 Memory Game</h3>
+                <p>Match pairs and test your memory</p>
+                <div id="memoryGrid" class="memory-grid"></div>
+                <button class="game-btn" onclick="initMemoryGame()">Start Game</button>
+                <p id="memoryResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>⭕ Tic Tac Toe</h3>
+                <p>Play against the computer</p>
+                <div id="ticTacGrid" class="tictac-grid"></div>
+                <button class="game-btn" onclick="initTicTacToe()">New Game</button>
+                <p id="ticTacResult" class="game-result"></p>
+            </div>
+
+            <div class="game-card">
+                <h3>🎯 Number Guessing</h3>
+                <p>Guess the number between 1-100</p>
+                <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess">
+                <button class="game-btn" onclick="guessNumber()">Guess</button>
+                <p id="guessResult" class="game-result"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AntiSOS - A Safe Haven for Introverts. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
